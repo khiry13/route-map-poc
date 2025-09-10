@@ -72,7 +72,7 @@ function Route() {
   return null;
 }
 
-export default function ClusterMap() {
+export default function RouteMap() {
   return (
     <APIProvider apiKey={process.env.REACT_APP_GOOGLE_MAPS_API_KEY}>
       <Map
